@@ -179,7 +179,7 @@ class ArrayBoom extends Phaser.Scene {
         this.bulletSpeed = 800;
 
         // update HTML description
-        document.getElementById('description').innerHTML = '<h2>Audio Practice</h2><br>LEFT: left // RIGHT: right // Z: fire/emit // SHIFT: slow down';
+        document.getElementById('description').innerHTML = '<h2>Escape the Card Game!</h2><br>LEFT: left // RIGHT: right // UP: up // DOWN: down // Z: fire/emit // SHIFT: slow down';
 
         // Put score on screen
         my.text.score = this.add.bitmapText(350, 0, "rocketSquare", "Score " + this.myScore);
